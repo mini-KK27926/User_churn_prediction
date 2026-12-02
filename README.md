@@ -25,10 +25,10 @@
 | `Sex` | категориальный | Пол |
 | `IsSeniorCitizen` | бинарный | Пенсионер (0/1) |
 | `HasPartner`, `HasChild` | категориальные | Семейное положение / дети |
-| `HasPhoneService`, `HasMultiplePhoneNumbers` | категориальные | Телефония |
+| `HasPhoneService`, `HasMultiplePhoneNumbers` | категориальные | Телефонные услуги |
 | `HasInternetService`, `HasOnlineSecurityService`, ... | категориальные | Интернет и доп. услуги |
 | `HasContractPhone` | категориальный | Тип контракта (month-to-month / one year / two year) |
-| `IsBillingPaperless` | категориальный | Безбумажный биллинг |
+| `IsBillingPaperless` | категориальный | Электронный счёт |
 | `PaymentMethod` | категориальный | Способ оплаты |
 | `Churn` | бинарный | Целевая переменная |
 
